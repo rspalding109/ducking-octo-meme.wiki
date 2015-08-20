@@ -1,0 +1,3 @@
+Welcome to the ducking-octo-meme wiki!
+# I love octocat
+the first wiki.  Why is it called wiki????????????
